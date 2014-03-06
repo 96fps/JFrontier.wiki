@@ -2,6 +2,8 @@ this is a test
 
 ![](https://docs.google.com/drawings/d/1Bn8lHjqPn37eXY-a51_ZTm3qfIXK12hhsZSggwhw8Z4/pub?w=630&amp;h=432)
 
+the following is the code:
+
 `camera.drawPlanet(pos3d planet, double radius){
 
 	double distance = pos3d.dist(camera, p);
@@ -12,6 +14,8 @@ this is a test
 	pos3d  normal   = pos3d.normalize(planet, camera);
 	camera.buffer.add(circle(center, y, normal));
 }`
+
+and pos3d.lerp() is as follows:
 
 `pos3d pos3d.lerp(pos3d a, pos3d b, double n){
 
