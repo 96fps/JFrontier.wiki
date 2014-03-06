@@ -5,7 +5,6 @@ this is a test
 the following is the code:
 
 	camera.drawPlanet(pos3d planet, double radius){
-
 		double distance = pos3d.dist(camera, p);
 		double theta    = arcsin(radius/distance);
 		double x        = radius*sin(theta);
@@ -18,7 +17,6 @@ the following is the code:
 and pos3d.lerp() is as follows:
 
 	pos3d pos3d.lerp(pos3d a, pos3d b, double n){
-
 		pos3d c=new pos3d(a.x*r + b.x*(1-r),
 				  a.y*r + b.y*(1-r),
 				  a.z*r + b.z*(1-r));
