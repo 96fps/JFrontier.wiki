@@ -2,7 +2,7 @@ this is a test
 
 ![](https://docs.google.com/drawings/d/1Bn8lHjqPn37eXY-a51_ZTm3qfIXK12hhsZSggwhw8Z4/pub?w=630&amp;h=432)
 
-`camera.drawPlanet(pos3d planet, double radius){
+camera.drawPlanet(pos3d planet, double radius){
 
 	double distance = pos3d.dist(camera, p);
 	double theta    = arcsin(radius/distance);
@@ -20,4 +20,4 @@ pos3d pos3d.lerp(pos3d a, pos3d b, double n){
 			  a.y*r + b.y*(1-r),
 			  a.z*r + b.z*(1-r));
 	return c;
-}`
+}
