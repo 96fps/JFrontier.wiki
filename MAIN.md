@@ -4,7 +4,7 @@ this is a test
 
 the following is the code:
 
-	`camera.drawPlanet(pos3d planet, double radius){
+	camera.drawPlanet(pos3d planet, double radius){
 
 		double distance = pos3d.dist(camera, p);
 		double theta    = arcsin(radius/distance);
@@ -13,7 +13,7 @@ the following is the code:
 		pos3d  center   = pos3d.lerp(planet, camera, x/distance);
 		pos3d  normal   = pos3d.normalize(planet, camera);
 		camera.buffer.add(circle(center, y, normal));
-	}`
+	}
 
 and pos3d.lerp() is as follows:
 
