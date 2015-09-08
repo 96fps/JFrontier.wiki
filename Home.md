@@ -1,1 +1,1 @@
-Welcome to the ZFront wiki!
+Welcome to the JFrontier wiki!
